@@ -1,150 +1,398 @@
-<!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curiosidades de Tecnologia</title>
+    <title>Como surgiu o mascote do android ?</title>
+    <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
     <style>
-        body {
-            font-family: Arial, sans-serif;
-             background-color: #06e14f;
-            color: #000000;
-            margin: 150px;
-            padding: 50px;
-        }
-        h3{
-            background-color: rgb(74, 129, 111);
-            color: #6fa089;
-        }
-        ul{
-            background-color: #0a4127;
-        }
-        header {
-            background: linear-gradient(to bottom, #064924, #000000);
-            color: rgb(255, 246, 246);
-            text-align: center;
-            padding: auto;
-            margin: auto;
-            
-        }
-        nav {
-          align-items: center;
-            overflow: hidden;
-           
-        }
-        nav a {
-            float: left;
-            display: block;
-            color: rgb(255, 249, 249);
-            padding: 14px 20px;
-            text-align: center;
-            text-decoration: none;
-            
-        }
-        nav a:hover {
-            background-color: #ddd;
-            color: black;
-        }
-        .content {
-            margin: 20px;
-        }
-        .section-title {
-            font-size: 1.5em;
-            margin-bottom: 10px;
-        }
-        .section-content {
-            margin-bottom: 20px;
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-            margin-top: 10px;
-        }
-        .extra {
-            background-color: #fff1f1;
-            padding: 15px;
-            border: 1px solid #ddd;
-            margin-top: 20px;
-        }
-        ul{
-            background-color: aquamarine;
-            color: #064924;
-        }
-        span{
-            
-            color: #06e14f;
-        }
-        .lo{
-            background-color: #ffffff;
-        }
+        @charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+@font-face {
+    font-family: 'Android';
+    src: url('/fontes/idroid.otf') format('opentype');
+    font-weight: normal;
+
+}
+
+/*  podemos também dar nomes as cores 👇👇 */
+
+:root {
+    --cor0: #c5ebd6;
+    --cor1: #83e1ad;
+    --cor2: #3ddc84;
+    --cor3: #2fa866;
+    --cor4: #1a5c37;
+    --cor5: #063d1e;
+
+    --fonte-padrao: Arial, Verdana, Helvetica, Sans-serif;
+    --fonte-destaque: 'Bebas Neue', Arial;
+    --font-android: 'Android', Arial;
+}
+
+body {
+    background-color: var(--cor0);
+    font-family: var(--fonte-padrao);
+}
+
+/* podemos também digitar a variável CSS. Ex.: var (--nome da cor) */
+
+a.externo::after {
+    content: '\00A0\1F517';
+}
+
+main p {
+    margin: 15px 0px;
+    text-align: justify;
+}
+
+header {
+    background-image: linear-gradient(to bottom, var(--cor3), var(--cor4));
+    max-width: 1200px;
+    min-width: 120px;
+    text-align: center;
+    padding: 20px;
+    margin: 10px 20px 20px 20px;
+    border-radius: 10px;
+    box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.429);
+}
+
+header>h1 {
+
+    color: white;
+    /* font-family: var(--fonte-destaque); */
+    font-family: var(--font-android);
+    font-size: 2.7em;
+    font-weight: normal;
+    text-shadow: 5px 5px 0px rgba(0, 0, 0, 0.419);
+}
+
+header>p {
+    color: white;
+    font-family: var(--fonte-padrao);
+    font-size: 1.2em;
+    max-width: 500px;
+    margin: auto;
+    padding-bottom: 50px;
+    padding-right: 10px;
+    padding-left: 10px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.419);
+
+}
+
+nav {
+    background: var(--cor5);
+    max-width: 1200px;
+    padding: 20px;
+    box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.429);
+    text-align: center;
+    margin: 20px 20px 20px 20px;
+    border-radius: 5px;
+}
+
+nav>a {
+    color: var(--cor2);
+    /* background-color: var(--cor3); */
+    padding: 10px;
+    margin: auto;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, var(--cor3), transparent);
+
+}
+
+nav>a:hover {
+    color: white;
+    background-color: var(--cor4);
+    font-size: 20px;
+}
+
+
+main {
+    min-width: 300px;
+    max-width: 1200px;
+    margin: 20px;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.461);
+    border-radius: 10px;
+
+}
+
+main img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+main h1 {
+    color: var(--cor4);
+    font-family: var(--font-android);
+    background-image: linear-gradient(to right, var(--cor1), transparent);
+    font-weight: normal;
+    font-size: 1.8em;
+}
+
+main h2 {
+    color: var(--cor3);
+    font-family: var(--font-android);
+    font-weight: normal;
+}
+
+
+main p {
+    margin: 15px 0px;
+    text-align: justify;
+    text-indent: 30px;
+    line-height: 2em;
+    padding: 5px;
+    font-size: 1.3em;
+}
+
+main strong {
+    color: var(--cor4);
+    font-weight: bold;
+}
+
+main a {
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--cor5);
+    background-color: var(--cor1);
+    padding: 2px 6px;
+    border-radius: 5px;
+    /* transition-duration: 0.5s; */
+}
+
+main a:hover {
+    background-color: var(--cor3);
+    font-size: 18px;
+}
+
+div.video {
+    /* background-color: red; */
+    /* margin-bottom: 30px; */
+    margin: 0px -20px 30px -20px;
+    padding: 20px;
+    padding-bottom: 57%;
+    position: relative;
+
+}
+
+div.video>iframe {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+
+
+}
+
+
+aside {
+    background-color: var(--cor1);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.335);
+}
+
+aside>h3 {
+    font-family: 'Android';
+    font-weight: normal;
+    background-color: var(--cor4);
+    color: white;
+    padding: 10px;
+    margin: -10px -10px 0px -10px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+aside a {
+    background-color: chartreuse;
+}
+
+aside a:hover {
+    background-color: white;
+}
+
+aside>ul {
+    list-style-type: '\2714\00A0\00A0';
+    list-style-position: inside;
+    columns: 2;
+    font-size: 1.2em;
+    letter-spacing: 2px;
+
+}
+
+footer {
+    background-color: var(--cor4);
+    color: white;
+    text-align: center;
+    font-size: 0.8em;
+    padding: 20px;
+    max-width: 1200px;
+    border-radius: 5px;
+    margin: 10px 20px 40px 20px;
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--cor1);
+    font-weight: bolder;
+}
+
+footer a:hover {
+    background-color: white;
+    border-radius: 5px;
+    color: var(--cor4);
+}
     </style>
 </head>
+
 <body>
-    <div class="lo">
-        <header>
-        <h1>Curiosidades de Tecnologia</h1>
-        <p>Tudo aquilo que você sempre quis saber sobre o mundo Tech, em um único lugar</p>
-         <nav>
-        <a href="#">Home</a>
-        <a href="#">Notícias</a>
-        <a href="#">Curiosidades</a>
-        <a href="#">Fale Conosco</a>
-        </nav>
-        </header>
+    <header>
+        <h1>Curiosidades e Tecnologia</h1>
+        <p>Tudo aquilo que você sempre quis saber sobre o mundo tech, em um único lugar. </p>
+    </header>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="noticias.html">Notícias</a>
+        <a href="curiosidades.html">Curiosidades</a>
 
-   
+    </nav>
+    <main>
+        <article>
+            <h1> História do Mascote do Android</h1>
 
-     <div class="content">
-        <div class="section-title">História do Mascote do Android</div>
-        <div class="section-content">
-            <p>Provavelmente você sabe que o sistema operacional Android, mantido pelo Google é um dos mais utilizados para dispositivos móveis em todo o mundo. Mas talvez você não saiba que o seu simpático mascote tem um nome e uma história muito curiosa? Pois acompanhe esse artigo para aprender muita coisa sobre esse robozinho.</p>
+            <p> Provavelmente você sabe que o sistema operacional <strong>Android</strong>, mantido pelo
+                <strong>Google</strong> é um dos mais utilizados
+                para dispositivos móveis em todo o mundo. Mas tavez você não saiba que o seu simpático mascote tem um
+                nome e uma história muito curiosa? Pois acompanhe esse artigo para aprender muita coisa sobre esse
+                robozinho.</p>
 
-            <h3>A primeira versão</h3>
-            <p>A primeira tentativa de criar um mascote surgiu em 2007 e veio de um desenvolvedor chamado <span >Dan Morrill</span>. Ele conta que abriu o <span>Inkscape</span>  (software livre para vetorização de imagens) e criou sua própria versão de robô. O objetivo era apenas personificar o sistema apenas para a sua equipe, não existia nenhuma solicitação da empresa para a criação de um mascote.</p>
-            <img src="dan-droids.png" alt="Primeira versão do mascote - Dan Droids">
+            <h2>A primeira versão</h2>
 
-            <p>Essa primeira versão bizarra até foi batizada em homenagem ao seu criador: seriam os Dandroids.</p>
+            <p> A primeira tentativa de criar um mascote surgiu em 2007 e veio de um desenvolvedor chamado <strong><a
+                        href="https://androidcommunity.com/dan-morrill-shows-us-the-android-mascot-that-almost-was-20130103/"
+                        target="_blank" class="externo">Dan Morrill</a></strong>.
+                Ele conta que abriu o <strong><a href="https://inkscape.org/pt-br/" target="_blank"
+                        class="externo">Inkscape </a></strong>(software livre para vetorização de imagens) e criou sua
+                própria versão
+                de robô. O objetivo era apenas personificar o sistema apenas para a a sua equipe, não existia nenhuma
+                solicitação da empresa para a criação de um mascote.</p>
 
-            <h3>Surge um novo mascote</h3>
-            <p>A ideia de ter um mascote foi amadurecendo e a missão foi passada para uma profissional da área. A ilustradora Russa <span>Irina Blok</span>, também funcionária do Google, ficou com a missão de representar o pequeno robô de uma maneira mais agradável.</p>
-            <img src="irina-blok.jpg" alt="Irina Blok, criadora do Bugdroid">
+            <picture>
+                <source media="(max-width: 600px)" srcset="imagens/dan-droids-pq.png">
+                <img src="dan-droids.png" alt="Primeiro mascote do android">
+            </picture>
 
-            <p>A ideia principal da Irina era representar tudo graficamente com poucos traços e de forma mais chapada. O desenho também deveria gerar identificação rápida com quem o olha. Surgiu então o Bugdroid, o novo mascote do Android.</p>
-            <img src="bugdroid.png" alt="Bugdroid, mascote do Android">
+            <p>Essa primeira versão bizarra até foi batizada em homenagem ao seu criador: seriam os
+                <strong>Dandroids</strong>.</p>
 
-            <p>A principal inspiração para os traços do novo <span>Bugdroid</span> veio daqueles bonequinhos que ilustram portas de banheiro para indicar o gênero de cada porta. Conta a lenda que a artista estava criando em sua mesa no escritório do Google e olhou para o lado dos banheiros e a identificação foi imediata: simples, limpo, objetivo.</p>
+            <h2>Surge um novo mascote</h2>
 
-            <h3>Quer aprender mais?</h3>
-            <p>Outro assunto curioso em relação ao Android é que cada versão sempre foi nomeada em homenagem a um doce, em ordem alfabética a partir da versão 1.5 até a 9.0.</p>
+            <p>A ideia de ter um mascote foi amadurecendo e a missão foi passada para uma profissional da área. A
+                ilustradora Russa <strong> <a href="https://www.irinablok.com/about" target="_blank"
+                        class="externo">Irina Blok</a></strong>, também funcionária do Google, ficou com a missão de
+                representar o pequeno
+                robô de uma maneira mais agradável.
+            </p>
 
-            <ul>
-                <li>1.5 - Cupcake</li>
-                <li>1.6 - Donut</li>
-                <li>3.0 - Eclair</li>
-                <li>2.2 - Froyo</li>
-                <li>2.3 - Gingerbread</li>
-                <li>3.0 - Honeycomb</li>
-                <li>4.0 - Ice Cream Sandwich</li>
-                <li>4.1 - Jelly Bean</li>
-                <li>4.4 - KitKat</li>
-                <li>5.0 - Lollipop</li>
-                <li>6.0 - Marshmallow</li>
-                <li>7.0 - Nougat</li>
-                <li>8.0 - Oreo</li>
-                <li>9.0 - Pie</li>
-            </ul>
+            <picture>
+                <source media="(max-width:600px)" srcset="imagens/irina-blok-pq.jpg">
+                <img src="irina-blok.jpg" alt="Irina Blok, criadora do Bugdroid">
+            </picture>
 
-            <p>Infelizmente, o Android Q não existiu, pois o Google resolveu pôr fim a essa divertida prática e começou a usar numerações, o que deu origem ao Android 10.</p>
+            <p> A ideia principal da Irina era representar tudo graficamente com poucos traços e de forma mais chapada.
+                O desenho também deveria gerar identificação rápida com quem o olha. Surgiu então o
+                <strong>Bugdroid</strong>, o novo
+                mascote do Android.</p>
 
-            <div class="extra">
-                <p><strong>Acesse aqui o site Android History</strong> para conhecer a sequência das versões "adocicadas" e o que cada uma trouxe para o sistema Android.</p>
+            <picture>
+                <source media="(max-width:600px)" srcset="imagens/bugdroid-pq.png">
+                <img src="bugdroid.png" alt="Bugdroid">
+
+            </picture>
+
+            <p> A principal inspiração para os traços do novo <strong>Bugdroid</strong> veio daqueles bonequinhos que
+                ilustram portas de
+                banheiro para indicar o gênero de cada porta. Conta a lenda que a artista estava criando em sua mesa no
+                escritório do <strong>Google</strong> e olhou para o lado dos banheiros e a identificação foi imediata:
+                simples, limpo,
+                objetivo.
+            </p>
+
+            <div class="video">
+
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/l2UDgpLz20M"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen=""></iframe>
+
             </div>
-        </div>
-        </div>
 
-        <footer>
-            <p style="text-align:center;">Site criado por Gustavo Guanabara para o CursoemVideo.</p>
-        </footer>
-   </div> 
+            <aside>
+
+                <h3>Quer aprender mais ? </h3>
+
+                <p> Outro assunto curioso em relação ao Android é que cada versão sempre foi nomeada em homenagem a um
+                    doce, em ordem alfabética a partir da versão 1.5 até a 9.0.</p>
+
+                <ul>
+                    <li> 1.5 - <abbr title="Bolo de copo">Cupcake</abbr></li>
+                    <li> 1.6 - <abbr title="Rosquinha">Donut</abbr></li>
+                    <li> 3.0 - <abbr title="Bomba">Eclair</abbr></li>
+                    <li> 2.2 - <abbr title="Iorgurte congelado">Froyo</abbr></li>
+                    <li> 2.3 - <abbr title="Biscoito de gengibre">Gingerbread</abbr></li>
+                    <li> 3.0 - <abbr title="Favo de mel">Honeycomb</abbr></li>
+                    <li>4.0 - <abbr title="Sanduiche de sorvete">Ice Cream Sandwich</abbr></li>
+                    <li> 4.1 - <abbr title="Jujuba">Jelly Bean</abbr></li>
+                    <li> 4.4 - <abbr title="KitKat">KitKat</abbr></li>
+                    <li> 5.0 - <abbr title="Pirulito">Lolipop</abbr></li>
+                    <li> 6.0 - <abbr title="Marshmallow">Marshmallow</abbr></li>
+                    <li> 7.0 - <abbr title="Torrone">Nougat</abbr></li>
+                    <li> 8.0 - <abbr title="Oreo">Oreo</abbr></li>
+                    <li> 9.0 - <abbr title="Torta">Pie</abbr></li>
+
+                </ul>
+
+                <p> Infelizmente, o <strong>Android Q</strong> não existiu, pois o Google resolveu pôr fim a essa
+                    divertida prática e
+                    começou
+                    a usar numerações, o que deu origem ao Android 10.
+                </p>
+                <p> Acesse aqui o site <strong> <a href="https://www.android.com/" target="_blank"
+                            class="externo">Android History</a></strong> para conhecer a sequência das versões
+                    "adocicadas" e o que cada
+                    uma
+                    trouxe para o sistema <strong>Android</strong>.
+                </p>
+
+            </aside>
+
+            <p>
+                Então é isso ! Espero que você tenha gostado do nosso artigo com essa curiosidade sobre o sistema
+                Android e
+                seu simpático mascote.
+            </p>
+
+        </article>
+    </main>
+    <footer>
+        <p>Site criado por Onésimo Brito com as aulas do <a href="https://gustavoguanabara.github.io/" target="_blank">
+                Profº Gustavo Guanabara </a>criador do
+
+            <a href="https://www.youtube.com/c/CursoemV%C3%ADdeo" target="_blank"> Curso em Vídeo.</a>
+        </p>
+    </footer>
+
+
+
 </body>
+
 </html>
